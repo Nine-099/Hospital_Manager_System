@@ -1,0 +1,84 @@
+/* 患者缴费页面样式 */
+
+@import "common.css";
+
+/* 主体内容区域 */
+.main-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.page-title {
+    font-size: 28px;
+    color: #333333;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* 区域标题 */
+.section-title {
+    font-size: 20px;
+    color: #333333;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007BFF;
+}
+
+/* 缴费项目 */
+.fee-item {
+    background: #FFFFFF;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fee-info h3 {
+    color: #333333;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.fee-info p {
+    color: #666666;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.amount {
+    color: #FF6B6B;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* 支付按钮 */
+.pay-btn {
+    background: #007BFF;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.pay-btn:hover {
+    background: #0056B3;
+}
+
+/* 无数据提示 */
+.no-data {
+    text-align: center;
+    padding: 40px;
+    color: #666666;
+    background: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}

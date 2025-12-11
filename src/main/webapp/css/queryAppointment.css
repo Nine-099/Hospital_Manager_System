@@ -1,0 +1,154 @@
+/* 预约记录查询页面样式 */
+
+@import "common.css";
+
+/* 主体内容区域 */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.main-container h1 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 22px;
+}
+
+/* 搜索区域 */
+.search_container {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.search-form .search-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #666;
+    min-width: 60px;
+}
+
+.form-group select {
+    height: 30px;
+    padding: 0 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background-color: #fff;
+    outline: none;
+}
+
+.search-btn {
+    height: 30px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+    background-color: #1890ff;
+    color: white;
+}
+
+/* 表格样式 */
+.table-container {
+    background-color: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th {
+    background-color: #f8f8f8;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: bold;
+    color: #666;
+    border-bottom: 1px solid #eee;
+}
+
+.data-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.data-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* 状态样式 */
+.pay-status,
+.status {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.pay-status.paid {
+    background-color: #f0f9ff;
+    color: #1890ff;
+    border: 1px solid #b3d8ff;
+}
+
+.pay-status.unpaid {
+    background-color: #fff7e6;
+    color: #fa8c16;
+    border: 1px solid #ffd591;
+}
+
+.status.waiting {
+    background-color: #e6f7ff;
+    color: #1890ff;
+    border: 1px solid #91d5ff;
+}
+
+.status.done {
+    background-color: #f6ffed;
+    color: #52c41a;
+    border: 1px solid #b7eb8f;
+}
+
+.status.canceled {
+    background-color: #fff1f0;
+    color: #ff4d4f;
+    border: 1px solid #ffccc7;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 0 10px;
+    }
+
+    .search-form{
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-group {
+        margin-bottom: 10px;
+    }
+
+    .data-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
